@@ -1,0 +1,528 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body{
+    background-color: #000 !important;
+}
+
+.head{
+    margin-left: 360px;
+    margin-top: 40px;
+}
+
+.logo{
+    width: 105px; 
+    height: 33px;
+} 
+
+.nav{
+   list-style: none;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 80px;
+   font-family: "Poppins", sans-serif;
+
+   
+
+}
+
+.navlink{
+   border: 2px solid white;
+   height: 100px;
+   width: 850px;
+   margin-left: 320px;
+   margin-top: -100px;
+   padding: 20px;
+   border-radius: 25px;
+}
+
+.loglink{
+    margin-left: 700px;
+    margin-top: -20px;
+}
+
+.logbutton{
+    height: 37px;
+    width: 90px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    font-family:"Poppins", sans-serif;
+    background: linear-gradient(90deg, #ffd700, #ff6600);
+    font-weight: 600;
+  
+}
+
+.car{
+    width: 1450px;
+    
+}
+
+.position{
+    position: absolute;
+    margin-top: 180px;
+    margin-left: 540px;
+    color: rgba(246, 242, 242, 0.822);
+    font-size: 24px;
+    letter-spacing: 2px;
+    font-family: "Poppins", sans-serif;
+    
+}
+
+.position::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #ffd700, #ff6600);
+    /* background-color: white; */
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s ;
+    transition-timing-function: ease-in-out;
+    transform: scaleX(0);
+
+}
+
+.position:hover::after{
+    transform: scaleX(1);
+
+}
+
+
+.relative{
+    color: rgba(246, 242, 242, 0.822);
+    position: absolute;
+    margin-top: 780px;
+    margin-left: 585px;
+    font-size: 24px;
+    letter-spacing: 2px;
+    font-family: "Poppins", sans-serif;
+}
+
+.relative::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #ffd700, #ff6600);
+    background-color: white;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s ;
+    transition-timing-function: ease-in-out;
+    transform: scaleX(0);
+}
+
+.relative:hover::after{
+        transform: scaleX(1);
+
+}
+
+.booking{
+     position: absolute;
+     margin-top: 850px;
+    margin-left: 650px;
+     font-size: 20px;
+    letter-spacing: 2px;
+    font-family: "Poppins", sans-serif;
+     font-weight: 550;
+     height: 40px;
+     width: 150px;
+     border-radius: 20px;
+     background: linear-gradient(90deg, #ffd700, #ff6600);
+    border: none;
+    cursor: pointer;
+}
+
+.yeslog{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+   background-color: rgba(0, 0, 0, 0.2);
+    
+}
+
+.logone{
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    height: 450px;
+    width: 460px;
+    margin-top: 120px;
+    background: transparent;
+    backdrop-filter: blur(16px); 
+    border-radius: 30px;
+
+}
+
+.inputbox{
+    position: relative;
+    width: 390px;
+    height: 50px;
+    border-bottom: 1.5px solid white;
+    margin-top: 50px;
+    margin-left: 35px;
+  
+
+}
+
+.userone{
+    height: 100%;
+    width: 340px;
+    background: transparent;
+    border: none;
+    outline: none;
+    margin-left: 05px;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    
+}
+
+.submitone{
+    height: 40px;
+    width: 160px;
+    margin-top: 20px;
+    margin-left: 155px;
+    font-size: 20px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    border-radius: 20px;
+    /* background: transparent;
+    color: white; */
+    border: none;
+    outline: none;
+    background-color: rgb(220, 232, 244);
+    
+}
+
+.submitone:hover{
+    background: linear-gradient(90deg, #ffd700, #ff6600);
+
+}
+
+.accountone{
+    color: white;
+    padding-left: 100px;
+    font-size: 20px;
+    
+    
+}
+
+.signone{
+    padding: 10px;
+    font-size: 20px;
+    color: #e07731ca;
+    text-decoration-line: none;
+       
+}
+
+
+.mailpass{
+    color: white;
+    position: absolute;
+    top: 70%;
+    left: 05px;
+    transform: translateY(-40px);
+    font-size: 20px;
+    pointer-events: none;
+    font-weight: 600;
+    transition: 0.5s;
+    
+}
+
+.inputbox input:focus~.mailpass,
+.inputbox input:valid~.mailpass{
+    top: -5px;
+}
+
+
+.icon{
+    color: white;
+    position: absolute;
+    right: 8px;
+    font-size: 1.3em;
+    
+    
+}
+
+
+.maringtop{
+    margin-top: 20px;
+}
+
+.logone1{
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    height: 540px;
+    width: 460px;
+    margin-top: 80px;
+    background: transparent;
+    backdrop-filter: blur(16px);
+    border-radius: 30px;
+
+}
+
+
+.accountone1{
+    color: white;
+    padding-left: 130px;
+    font-size: 20px;
+       
+}
+
+
+.signone1{
+    padding: 10px;
+    font-size: 20px;
+    color: rgb(72, 175, 215);
+    text-decoration-line: none;
+    
+    
+}
+
+
+
+.submitone1{
+    height: 40px;
+    width: 160px;
+    margin-top: 20px;
+    margin-left: 155px;
+    font-size: 20px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    border-radius: 20px;
+    /* background: transparent;
+    color: white; */
+    border: none;
+    outline: none;
+    background-color: rgb(220, 232, 244);
+}
+
+
+.scrolling{
+    border: 3px solid white;
+    height: 668px;
+    width: 1300px;
+    margin-top: 37px;
+    margin-left: 85px;
+    border-radius: 60px;
+}
+/* 
+.rollcar{
+    height: 658px;
+    width: 1250px;
+    border-radius: 60px;
+
+} */
+
+.fleetdot{
+    border: 0.5px solid rgba(255, 255, 255, 0.498);
+    height: 50px;
+    width: 300px;
+    margin-left: 580px;
+    margin-top: 40px;
+    padding: 10px;
+    border-radius: 25px;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    color: white;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.thundred{
+    margin-right: 10px;
+    color: #FFA500;
+}
+
+.luxcar{
+    color: #FFA500;
+    text-align: center;
+    font-family: "Merriweather", serif;
+    font-size: 40px;
+    margin-top: 30px;
+    font-weight: 700;
+}
+
+.para{
+    color: rgba(246, 242, 242, 0.822);
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    margin-top: 30px;
+    font-weight: 500;
+}
+
+.expara{
+    color: white;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    margin-top: 60px;
+    margin-left: 100px;
+    margin-right: 100px;
+    font-weight: 600;
+}
+
+.hrtag{
+    border: 2px solid rgb(255, 255, 255);
+     margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 50px;
+}
+
+.infincar{
+    border: 2px solid white;
+    height: 600px;
+    width: 424px;
+    margin-top: 50px;
+    margin-left: 50px;
+    border-radius: 25px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.infincar:hover{
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.carent{
+    position: absolute;
+    height: 35px;
+    width: 110px;
+    background: linear-gradient(90deg, #ffd700, #ff6600);
+    color: black;
+    border-radius: 20px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    margin-top: -50px;
+    margin-left: 290px;
+    cursor: pointer;
+    border: none;
+    outline: none;
+}
+
+.carmodel{
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    margin-left: 30px;
+}
+
+.carbrand{
+    color: rgba(255, 255, 255, 0.567);
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    margin-left: 45px;
+    margin-top: 05px;
+}
+
+.carman{
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    margin-left: 150px;
+    margin-top: 20px;
+}
+
+.usericon{
+    color: rgba(255, 255, 255, 0.567);
+    font-size: 25px;
+    margin-left: 330px;
+}
+
+.seat{
+    color: rgba(255, 255, 255, 0.567);
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    margin-left: 35px;
+    margin-top: -25px;
+}
+
+.threeuser{
+    margin-right: 10px;
+    color: #7dc2de;
+    font-size: 22px;
+}
+
+.fuel{
+    color: rgba(255, 255, 255, 0.567);
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    margin-left: 140px;
+    margin-top: -25px;
+}
+
+.fuelicon{
+    margin-right: 10px;
+    color:  #FFA500;
+    font-size: 22px;
+}
+
+.milege{
+    color: rgba(255, 255, 255, 0.567);
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    margin-left: 36px;
+    margin-top: -25px;
+    margin-top: 30px;
+   
+   
+}
+
+.milegeicon{
+    margin-right: 10px;
+    color:  #32CD32;
+    font-size: 22px;
+}
+
+.premium{
+    color:  rgba(255, 255, 255, 0.567);
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    margin-left: 120px;
+    margin-top: 30px;
+   
+}
+
+.nissan{
+    margin-right: 5px;
+    font-size: 25px;
+    color: yellow;
+}
+
+.marginbutton{
+    margin-top: 40px;
+    margin-left: 120px;
+  
+}
+
+.paddingbutton{
+    height: 40px;
+    width: 180px;
+    font-size: 20px;
+    color: black;
+    background: linear-gradient(90deg, #ffd700, #ff6600);
+    border-radius: 20px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    outline: none;
+}
